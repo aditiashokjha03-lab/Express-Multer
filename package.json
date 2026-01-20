@@ -1,0 +1,25 @@
+{
+  "name": "masai-signup-assignment",
+  "version": "1.0.0",
+  "description": "Express app for user signup with profile image upload to Cloudinary",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "Aditi",
+  "license": "MIT",
+  "dependencies": {
+    "cloudinary": "^2.9.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2",
+    "fs-extra": "^11.2.0",
+    "multer": "^1.4.5-lts.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

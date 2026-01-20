@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "9b40ea3f-b944-47f0-8617-59dd37f7f22c",
+      "name": "Aditi",
+      "email": "aditi@example.com",
+      "password": "secret123",
+      "profilePic": "https://res.cloudinary.com/dar59i1du/image/upload/v1768930852/masai-signups/v6q1wrn6red6glx7rzko.jpg"
+    }
+  ]
+}
